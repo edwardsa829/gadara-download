@@ -1,1 +1,131 @@
-<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1pCot9PPcqDA5HggmwaBvubBdoMOzuDeo" width="640" height="480"></iframe>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // On a phone in Polish the Polish page opens, unless English was chosen there.
+    if ((navigator.language || '').toLowerCase().startsWith('pl') && location.hash !== '#en') location.replace('pl/');
+  </script>
+  <title>Gadara: your calls, recorded automatically</title>
+  <meta name="description" content="Gadara records phone and WhatsApp calls by itself, both voices. If you like, it also writes them down and turns them into summaries, lists and tables. All of it on your phone.">
+  <meta name="theme-color" content="#0b6e69">
+  <link rel="canonical" href="https://edwardsa829.github.io/gadara-download/">
+  <link rel="alternate" hreflang="en" href="https://edwardsa829.github.io/gadara-download/">
+  <link rel="alternate" hreflang="pl" href="https://edwardsa829.github.io/gadara-download/pl/">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="Gadara: your calls, recorded automatically">
+  <meta property="og:description" content="Gadara records phone and WhatsApp calls by itself, both voices. If you like, it also writes them down and turns them into summaries, lists and tables. All of it on your phone.">
+  <meta property="og:url" content="https://edwardsa829.github.io/gadara-download/">
+  <meta property="og:image" content="https://edwardsa829.github.io/gadara-download/icon.png">
+</head>
+<body>
+  <header class="top">
+    <div class="wide">
+      <nav class="language"><a href="pl/" lang="pl" hreflang="pl">Polski</a></nav>
+      <div class="words">
+        <h1><img src="icon.svg" alt="" width="56" height="56">Gadara</h1>
+        <p class="tagline">Your calls, recorded automatically</p>
+        <p class="lead">Gadara records phone and WhatsApp calls by itself, both voices. If you like, it also writes them down and turns them into summaries, lists and tables. All of it on your phone.</p>
+        <a class="get" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.gadara.app%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fedwardsa829%2Fgadara-download%22%2C%22author%22%3A%22edwardsa829%22%2C%22name%22%3A%22Gadara%22%2C%22additionalSettings%22%3A%22%7B%7D%22%7D">Install with Obtainium</a>
+        <p class="small">Obtainium is a free app that installs Gadara and keeps it up to date.</p>
+        <p class="elsewhere" hidden>The button works on an Android phone. Open this page there: <b>edwardsa829.github.io/gadara-download</b></p>
+      </div>
+      <svg class="parrot" viewBox="22 6 68 82" aria-hidden="true">
+        <path fill="#FFC145" d="M46,31C37,31 29,27 26,20C33,17 40,19 45,24C43,18 45,12 50,9C56,14 58,22 56,30Z"/>
+        <path fill="#FF7A59" d="M27,118V51A24.5,24.5 0 0 1 51.5,26.5C64,26.5 74,35 76,47L70,66C74,78 76,98 76,118Z"/>
+        <path fill="#FFF7EC" d="M57,37A13.5,13.5 0 1 0 57,64C62,64 66,63 69,60L73,43C69,39 63,37 57,37Z"/>
+        <path fill="#24304F" d="M66,61C71,61 76,63 78,67C75,72 69,72 65,69Z"/>
+        <path fill="#FFC145" d="M69,40C83,39 91,50 86,69C83,63 76,61 66,61.5C64,53 65,45 69,40Z"/>
+        <circle fill="#24304F" cx="56" cy="50" r="6.5"/>
+        <circle fill="#FF7A59" cx="56" cy="50" r="2.6"/>
+      </svg>
+    </div>
+  </header>
+
+  <main class="wide">
+    <section>
+      <h2>How to install</h2>
+      <ol class="steps">
+        <li>
+          <h3>Tap the button</h3>
+          <p>Obtainium opens and asks whether to import the app. Tap <b>Continue</b>.</p>
+          <p class="first"><b>No Obtainium yet?</b> <a href="https://github.com/ImranR98/Obtainium/releases/latest/download/app-release.apk">Download Obtainium</a> and open the file to install it. If Android asks, allow your browser to install apps. Then come back to this page and tap the button.</p>
+        </li>
+        <li>
+          <h3>Install Gadara</h3>
+          <p>In Obtainium, open <b>Gadara</b> in the list and tap <b>Install</b>. The first time, Android asks you to allow Obtainium to install apps.</p>
+        </li>
+        <li>
+          <h3>Open Gadara and follow the setup</h3>
+          <p>It takes about three minutes and needs Wi-Fi. You do it once; after that there is nothing to do when a call comes in.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>From call to list</h2>
+      <div class="example">
+        <p class="said">“Hi, could you bring us three crates of tomatoes and two boxes of eggs on Thursday?”</p>
+        <table>
+          <thead><tr><th scope="col">Item</th><th scope="col">Amount</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Tomatoes</th><td>3 crates</td></tr>
+            <tr><th scope="row">Eggs</th><td>2 boxes</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="facts">
+        <div>
+          <h3>Stays on your phone</h3>
+          <p>Recordings and transcripts are kept inside the app. Nothing is uploaded or backed up, and you can delete a call for good at any time.</p>
+        </div>
+        <div>
+          <h3>Transcripts, if you want them</h3>
+          <p>In English and Polish, made on the phone itself. For this the app downloads a speech model once (about 0.5 GB); the phone needs 4 GB of memory.</p>
+        </div>
+        <div>
+          <h3>Summaries, lists and tables</h3>
+          <p>Orders, to-dos, appointments, or whatever you describe in your own words. This needs a second download (about 2.5 GB). It can make mistakes, so you can check and correct everything.</p>
+        </div>
+        <div>
+          <h3>Updates</h3>
+          <p>Obtainium tells you when there is a new version. Your recordings stay.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Good to know</h2>
+      <div class="facts">
+        <div>
+          <h3>Your phone</h3>
+          <p>Gadara needs Android 12 or newer. WhatsApp calls need Android 14 or newer.</p>
+        </div>
+        <div>
+          <h3>After a restart</h3>
+          <p>The phone has to join Wi-Fi once before calls are recorded again. The app warns you until then.</p>
+        </div>
+        <div>
+          <h3>Before you uninstall</h3>
+          <p>Uninstalling the app deletes all recordings.</p>
+        </div>
+        <div>
+          <h3>Know the rules</h3>
+          <p>In some countries you must tell the other person that the call is being recorded. Please check what applies to you.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="wide">Questions or problems? <a href="https://github.com/edwardsa829/gadara-download/issues">Write to us on GitHub</a></p>
+  </footer>
+
+  <script>
+    if (!/Android/i.test(navigator.userAgent)) document.querySelector('.elsewhere').hidden = false;
+  </script>
+</body>
+</html>
